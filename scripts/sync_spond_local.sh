@@ -3,6 +3,8 @@
 # og pusher data/spond_events.json bare hvis innholdet har endret seg.
 # Ved feil sendes varsel på Telegram. Kjøres av crontab.
 set -uo pipefail
+# cron har minimal PATH; git ligger i ~/.local/bin
+export PATH="$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin"
 REPO="/home/copilot/projects/algardkarate"
 PY="/home/copilot/projects/karateklubb/.venv/bin/python"
 LOG="$HOME/.hermes/cache/spond_sync.log"
@@ -25,7 +27,12 @@ if git diff --quiet -- data/spond_events.json; then
   echo "$(date '+%F %T') ingen endring" >>"$LOG"; exit 0
 fi
 git add data/spond_events.json
-git commit -q -m "Spond-arrangementer oppdatert ($(date '+%d.%m.%Y'))" \
-  && git push -q origin HEAD:main >>"$LOG" 2>&1 \
-  || { notify "Spond-synk: commit/push feilet $(date '+%d.%m %H:%M')"; exit 1; }
+if ! git commit -q -m "Spond-arrangementer oppdatert ($(date '+%d.%m.%Y'))" >>"$LOG" 2>&1; then
+  echo "$(date '+%F %T') COMMIT FEILET" >>"$LOG"
+  notify "Spond-synk: commit/push feilet $(date '+%d.%m %H:%M')"; exit 1
+fi
+if ! git push -q origin HEAD:main >>"$LOG" 2>&1; then
+  echo "$(date '+%F %T') PUSH FEILET" >>"$LOG"
+  notify "Spond-synk: commit/push feilet $(date '+%d.%m %H:%M')"; exit 1
+fi
 echo "$(date '+%F %T') pushet ny data" >>"$LOG"
