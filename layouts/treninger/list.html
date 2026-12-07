@@ -57,7 +57,7 @@
 {{ end }}
 
 {{ define "scripts" }}
-{{ $events := site.Data.spond_events | default slice }}
+{{ $events := hugo.Data.spond_events | default slice }}
 <script>
 const EVENTS = {{ $events | jsonify | safeJS }};
 

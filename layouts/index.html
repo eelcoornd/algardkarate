@@ -37,7 +37,7 @@
   </div>
 </section>
 
-{{ $eventsJSON := site.Data.spond_events | default slice }}
+{{ $eventsJSON := hugo.Data.spond_events | default slice }}
 {{ $now := now }}
 {{ $upcoming := slice }}
 {{ range $eventsJSON }}

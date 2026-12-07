@@ -31,7 +31,7 @@
   </a>
 </div>
 
-{{ $events := site.Data.kampsport_events | default slice }}
+{{ $events := hugo.Data.kampsport_events | default slice }}
 <div class="event-list">
   {{ if $events }}
     {{ range $events }}

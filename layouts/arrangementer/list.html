@@ -1,7 +1,7 @@
 {{ define "main" }}
 <div style="padding:16px;">
   <h1 style="font-size:20px;margin-bottom:16px;">Arrangementer</h1>
-  {{ range .Site.Data.spond_events }}
+  {{ range hugo.Data.spond_events }}
     {{ if not .cancelled }}
     <div class="arrangement" style="background:white;border-radius:12px;padding:16px;margin-bottom:12px;box-shadow:0 1px 4px rgba(0,0,0,0.08);">
       <h2 style="font-size:16px;font-weight:700;margin-bottom:8px;">{{ .title }}</h2>
