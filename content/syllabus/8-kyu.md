@@ -29,17 +29,17 @@ weight: 8
 
 | Teknikk | Beskrivelse | |
 |---|---|---|
-| **Uchi Uke** Gedan Barai **Seiken/Shuto** | med begge hender samtidig | Kankū - 観空 - Jaap Kooman |
+| **Uchi Uke** Gedan Barai **Seiken/Shuto** | med begge hender samtidig | <img src="/images/syllabus/kooman/seiken_uchi_uke_gedan_barai_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shuto_uchi_uke_gedan_barai_400.png" style="width:150px;"> |
 | **Morote Chudan Uchi Uke** | Assisted Outside to Inside Block | <img src="/images/syllabus/kooman/seiken_morote_uchi_uke_400.png" style="width:150px;"> |
 
 ### 4. Keri (Spark)
 
-| Teknikk | | Referanse |
+| Teknikk | | Bilde |
 |---|---|---|
-| Kansetsu Geri | | Sokugi Taikyoku - Jaap Kooman |
-| Yoko Geri (Jodan, Chudan) | | Sokugi Taikyoku - Jaap Kooman |
-| Mawashi Geri Chusoku (Jodan, Chudan, Gedan) | | Kyokushin Kumite 極真本组手 - Jaap Kooman |
-| Mawashi Geri Haisoku (Jodan, Chudan, Gedan) | | Garyu - 臥竜 - Jaap Kooman |
+| Kansetsu Geri | | <img src="/images/syllabus/kooman/kansetsu_geri_400.png" style="width:150px;"> |
+| Yoko Geri (Jodan, Chudan) | | <img src="/images/syllabus/kooman/jodan_yoko_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_yoko_geri_400.png" style="width:150px;"> |
+| Mawashi Geri Chusoku (Jodan, Chudan, Gedan) | | <img src="/images/syllabus/kooman/chusoku_jodan_mawashi_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chusoku_chudan_mawashi_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chusoku_gedan_mawashi_geri_400.png" style="width:150px;"> |
+| Mawashi Geri Haisoku (Jodan, Chudan, Gedan) | | <img src="/images/syllabus/kooman/mawashi_geri_haisoku_jodan_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/mawashi_geri_haisoku_chudan_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/heisoku_gedan_mawashi_geri_400.png" style="width:150px;"> |
 
 ### Ido (Grunnleggende bevegelser)
 
