@@ -11,10 +11,10 @@ weight: 9
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| **Musubi Dachi** | Open Toe Stance | <img src="/images/syllabus/9-kyu/musubi-dachi.png" style="width:120px;"> |
+| **Musubi Dachi** | Hælene samlet, tærne pekende utover | <img src="/images/syllabus/9-kyu/musubi-dachi.png" style="width:120px;"> |
 | **Heiko Dachi** | | <img src="/images/syllabus/9-kyu/heiko-dachi.png" style="width:120px;"> |
 | **Heisoku Dachi** | | <img src="/images/syllabus/9-kyu/heisuko-dachi.png" style="width:120px;"> |
-| **Kokutsu Dachi** | Backward Leaning Stance | <img src="/images/syllabus/9-kyu/kokutsu-dachi.png" style="width:120px;"> |
+| **Kokutsu Dachi** | Bakovervektet stilling | <img src="/images/syllabus/9-kyu/kokutsu-dachi.png" style="width:120px;"> |
 
 ### 2. Tsuki (Slag)
 

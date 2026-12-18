@@ -19,18 +19,18 @@ weight: 8
 
 | Teknikk | Beskrivelse | |
 |---|---|---|
-| **Uraken Ganmen Uchi** | Back Fist to Front of Face | <img src="/images/syllabus/kooman/uraken_ganmen_uchi_400.png" style="width:150px;"> |
-| **Uraken Sayu Ganmen Uchi** | Back Fist to Side of Face | <img src="/images/syllabus/kooman/uraken_saya_ganmen_uchi_400.png" style="width:150px;"> |
-| **Uraken Hizo Uchi** | Back Fist to Spleen | <img src="/images/syllabus/kooman/uraken_hiza_uchi_400.png" style="width:150px;"> |
-| **Uraken Mawashi Uchi** | Back Fist Strike to the Side of the Head | <img src="/images/syllabus/kooman/uraken_mawashi_uchi_400.png" style="width:150px;"> |
-| **Uraken Oroshi Ganmen Uchi** | Back Fist Descending to Face | <img src="/images/syllabus/kooman/uraken_oroshi_ganmen_uchi_400.png" style="width:150px;"> |
+| **Uraken Ganmen Uchi** | Baknokeslag mot ansiktet forfra | <img src="/images/syllabus/kooman/uraken_ganmen_uchi_400.png" style="width:150px;"> |
+| **Uraken Sayu Ganmen Uchi** | Baknokeslag mot siden av ansiktet | <img src="/images/syllabus/kooman/uraken_saya_ganmen_uchi_400.png" style="width:150px;"> |
+| **Uraken Hizo Uchi** | Baknokeslag mot milten | <img src="/images/syllabus/kooman/uraken_hiza_uchi_400.png" style="width:150px;"> |
+| **Uraken Mawashi Uchi** | Baknokeslag i sirkel mot siden av hodet | <img src="/images/syllabus/kooman/uraken_mawashi_uchi_400.png" style="width:150px;"> |
+| **Uraken Oroshi Ganmen Uchi** | Baknokeslag nedover mot ansiktet | <img src="/images/syllabus/kooman/uraken_oroshi_ganmen_uchi_400.png" style="width:150px;"> |
 
 ### 3. Uke (Blokkeringer)
 
 | Teknikk | Beskrivelse | |
 |---|---|---|
 | **Uchi Uke** Gedan Barai **Seiken/Shuto** | med begge hender samtidig | <img src="/images/syllabus/kooman/seiken_uchi_uke_gedan_barai_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shuto_uchi_uke_gedan_barai_400.png" style="width:150px;"> |
-| **Morote Chudan Uchi Uke** | Assisted Outside to Inside Block | <img src="/images/syllabus/kooman/seiken_morote_uchi_uke_400.png" style="width:150px;"> |
+| **Morote Chudan Uchi Uke** | Støttet blokk utenfra og inn | <img src="/images/syllabus/kooman/seiken_morote_uchi_uke_400.png" style="width:150px;"> |
 
 ### 4. Keri (Spark)
 

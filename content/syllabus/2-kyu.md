@@ -73,7 +73,7 @@ weight: 2
 
 | |
 |---|
-| 1. Back in Gedan Barai, forward with Ago Uchi og Gyaku Tsuki, one step Mae Geri (Oi Ashi), Mawashi Geri, Ushiro Geri, Gedan Barai, Gyaku Tsuki |
+| 1. Bakover i Gedan Barai, fremover med Ago Uchi og Gyaku Tsuki, ett steg Mae Geri (Oi Ashi), Mawashi Geri, Ushiro Geri, Gedan Barai, Gyaku Tsuki |
 
 ---
 
