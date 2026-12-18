@@ -15,33 +15,33 @@ weight: 6
 
 ### 2. Tsuki (Slag)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| **Shuto Yoko Ganmen Uchi** | Håndkant til siden av ansiktet |
-| **Shuto Sakotsu Uchi** | Håndkant til kragebein |
-| **Shuto Hizo Uchi** | Håndkant til milt |
-| **Shuto Jodan Uchi Uchi** | Innover håndkantslag mot Jodan |
-| **Shuto Sakotsu Uchi Komi** | Drivende håndkant til kragebein |
-| **Ushiro Hiji Ate** | Albue bakover |
-| **Nihon Nukite** | To-finger spydhånd |
-| **Yonhon Nukite** | Jodan, Chudan |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| **Shuto Yoko Ganmen Uchi** | Håndkant til siden av ansiktet | |
+| **Shuto Sakotsu Uchi** | Håndkant til kragebein | <img src="/images/syllabus/kooman/shuto_sakotsu_uchi_400.png" style="width:150px;"> |
+| **Shuto Hizo Uchi** | Håndkant til milt | <img src="/images/syllabus/kooman/shuto_hizo_uchi_400.png" style="width:150px;"> |
+| **Shuto Jodan Uchi Uchi** | Innover håndkantslag mot Jodan | <img src="/images/syllabus/kooman/shuto_uchi_uchi_400.png" style="width:150px;"> |
+| **Shuto Sakotsu Uchi Komi** | Drivende håndkant til kragebein | <img src="/images/syllabus/kooman/shuto_sakotsu_uchi_komi_400.png" style="width:150px;"> |
+| **Ushiro Hiji Ate** | Albue bakover | <img src="/images/syllabus/kooman/hiji_ushiro_ate_400.png" style="width:150px;"> |
+| **Nihon Nukite** | To-finger spydhånd | <img src="/images/syllabus/kooman/nihon_nukite_400.png" style="width:150px;"> |
+| **Yonhon Nukite** | Jodan, Chudan | <img src="/images/syllabus/kooman/jodan_yonhon_nukite_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_yonhon_nukite_400.png" style="width:150px;"> |
 
 ### 3. Uke (Blokkeringer)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| **Enkei Gyaku Tsuki** | Sirkulær motslag |
-| **Mawashi Gedan Barai** | Sirkulær lavblokk |
-| **Juji Gedan Barai** | X-blokk lavt |
-| **Hiji Uke** | Albueblokk |
-| **Jodan Shuto Uchi Uke** | Håndkant innenfra ut, høyt nivå |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| **Enkei Gyaku Tsuki** | Sirkulær motslag | <img src="/images/syllabus/kooman/enkei_gyaku_tsuki_400.png" style="width:150px;"> |
+| **Mawashi Gedan Barai** | Sirkulær lavblokk | <img src="/images/syllabus/kooman/seiken_mawashi_gedan_barai_400.png" style="width:150px;"> |
+| **Juji Gedan Barai** | X-blokk lavt | <img src="/images/syllabus/kooman/juji_gedan_barai_400.png" style="width:150px;"> |
+| **Hiji Uke** | Albueblokk | <img src="/images/syllabus/kooman/hiji_chudan_uke_400.png" style="width:150px;"> |
+| **Jodan Shuto Uchi Uke** | Håndkant innenfra ut, høyt nivå | <img src="/images/syllabus/kooman/shuto_uchi_uke_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shuto_jodan_uchi_uke_400.png" style="width:150px;"> |
 
 ### 4. Keri (Spark)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| Ushiro Geri | Jodan, Chudan, Gedan – 3 metoder |
-| Ushiro Mawashi Geri | Jodan, Chudan, Gedan |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| Ushiro Geri | Jodan, Chudan, Gedan – 3 metoder | <img src="/images/syllabus/kooman/jodan_ushiro_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_ushiro_geri_1_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_ushiro_geri_2_400.png" style="width:150px;"> |
+| Ushiro Mawashi Geri | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/jodan_ushiro_mawashi_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_ushiro_mawashi_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/gedan_ushiro_mawashi_geri_400.png" style="width:150px;"> |
 
 ### Ido (Grunnleggende bevegelser)
 
@@ -57,11 +57,11 @@ weight: 6
 
 ### Pinan Sono Ni
 <div style="overflow:hidden;clear:both;"></div>
-<a href="https://www.youtube.com/watch?v=K_l3hQwQbCI" target="_blank" style="display:block;position:relative;margin-bottom:16px;max-width:100%;clear:both;"><img src="https://img.youtube.com/vi/K_l3hQwQbCI/hqdefault.jpg" style="width:100%;border-radius:8px;"><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(200,0,0,0.85);border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;"><span style="color:white;font-size:22px;margin-left:5px;">&#9654;</span></div></a>
+<video controls preload="none" playsinline width="100%" style="border-radius:8px;max-width:560px;display:block;margin-bottom:16px;"><source src="https://jaapkooman.nl/images/kyokushin_karate/kata/pinan/pinan_sono_ni.mp4" type="video/mp4"></video>
 
 ### Pinan Sono San
 <div style="overflow:hidden;clear:both;"></div>
-<a href="https://www.youtube.com/watch?v=6EXqLrh6Z0g" target="_blank" style="display:block;position:relative;margin-bottom:16px;max-width:100%;clear:both;"><img src="https://img.youtube.com/vi/6EXqLrh6Z0g/hqdefault.jpg" style="width:100%;border-radius:8px;"><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(200,0,0,0.85);border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;"><span style="color:white;font-size:22px;margin-left:5px;">&#9654;</span></div></a>
+<video controls preload="none" playsinline width="100%" style="border-radius:8px;max-width:560px;display:block;margin-bottom:16px;"><source src="https://jaapkooman.nl/images/kyokushin_karate/kata/pinan/pinan_sono_san.mp4" type="video/mp4"></video>
 
 ---
 

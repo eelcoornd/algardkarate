@@ -9,27 +9,27 @@ weight: 1
 
 ### 1. Tsuki (Slag)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| **Keiko Uchi** | |
-| **Haito Uchi** | Jodan, Chudan, Gedan |
-| **Morote Haito Uchi** | Jodan, Chudan |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| **Keiko Uchi** | | <img src="/images/syllabus/kooman/keiko_uchi_400.png" style="width:150px;"> |
+| **Haito Uchi** | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/haito_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/haito_chudan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/haito_gedan_uchi_400.png" style="width:150px;"> |
+| **Morote Haito Uchi** | Jodan, Chudan | <img src="/images/syllabus/kooman/haito_morote_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/haito_morote_chudan_uchi_400.png" style="width:150px;"> |
 
 ### 2. Uke (Blokkeringer)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| **Chudan Haito Uchi Uke** | Innerhåndkant blokk innenfra ut |
-| **Osae Uke** | Trykkende blokk |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| **Chudan Haito Uchi Uke** | Innerhåndkant blokk innenfra ut | <img src="/images/syllabus/kooman/haito_uchi_uke_400.png" style="width:150px;"> |
+| **Osae Uke** | Trykkende blokk | |
 
 ### 3. Keri (Spark)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| Yoko Tobi Geri | Hopp-sidespark |
-| Mawashi Tobi Geri | Hopp-sirkelspark |
-| Ushiro Tobi Geri | Hopp-bakoverspark |
-| Ushiro Mawashi Tobi Geri | Hopp-bakover sirkelspark |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| Yoko Tobi Geri | Hopp-sidespark | <img src="/images/syllabus/kooman/yoko_tobi_geri_400.png" style="width:150px;"> |
+| Mawashi Tobi Geri | Hopp-sirkelspark | <img src="/images/syllabus/kooman/mawashi_tobi_geri_400.png" style="width:150px;"> |
+| Ushiro Tobi Geri | Hopp-bakoverspark | |
+| Ushiro Mawashi Tobi Geri | Hopp-bakover sirkelspark | <img src="/images/syllabus/kooman/ushiro_mawashi_tobi_geri_400.png" style="width:150px;"> |
 
 ---
 
@@ -37,11 +37,11 @@ weight: 1
 
 ### Geki Sai Sho
 <div style="overflow:hidden;clear:both;"></div>
-<a href="https://www.youtube.com/watch?v=8R1QYLg3i0c" target="_blank" style="display:block;position:relative;margin-bottom:16px;max-width:100%;clear:both;"><img src="https://img.youtube.com/vi/8R1QYLg3i0c/hqdefault.jpg" style="width:100%;border-radius:8px;"><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(200,0,0,0.85);border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;"><span style="color:white;font-size:22px;margin-left:5px;">&#9654;</span></div></a>
+<video controls preload="none" playsinline width="100%" style="border-radius:8px;max-width:560px;display:block;margin-bottom:16px;"><source src="https://jaapkooman.nl/images/kyokushin_karate/kata/gekisai_sho/gekisai_sho.mp4" type="video/mp4"></video>
 
 ### Yantsu
 <div style="overflow:hidden;clear:both;"></div>
-<a href="https://www.youtube.com/watch?v=cV3VWjNMC2k" target="_blank" style="display:block;position:relative;margin-bottom:16px;max-width:100%;clear:both;"><img src="https://img.youtube.com/vi/cV3VWjNMC2k/hqdefault.jpg" style="width:100%;border-radius:8px;"><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(200,0,0,0.85);border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;"><span style="color:white;font-size:22px;margin-left:5px;">&#9654;</span></div></a>
+<video controls preload="none" playsinline width="100%" style="border-radius:8px;max-width:560px;display:block;margin-bottom:16px;"><source src="https://jaapkooman.nl/images/kyokushin_karate/kata/yantsu/yantsu.mp4" type="video/mp4"></video>
 
 ---
 

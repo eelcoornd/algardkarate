@@ -9,27 +9,27 @@ weight: 2
 
 ### 1. Tsuki (Slag)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| **Ryuto Ken Tsuki** | Jodan, Chudan |
-| **Naka Yubi Ippon Ken** | Jodan, Chudan – langfinger-knoke |
-| **Oya Yubi Ippon Ken** | Jodan, Chudan – tommelknoke |
-| **Hitosashi Yubi Ippon Ken** | Jodan, Chudan – pekefinger-knoke |
-| **Yama Tsuki** | U-formet dobbel slag |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| **Ryuto Ken Tsuki** | Jodan, Chudan | |
+| **Naka Yubi Ippon Ken** | Jodan, Chudan – langfinger-knoke | <img src="/images/syllabus/kooman/nakayubi_ippon_ken_tsuki_400.png" style="width:150px;"> |
+| **Oya Yubi Ippon Ken** | Jodan, Chudan – tommelknoke | <img src="/images/syllabus/kooman/oyayubi_ippon_ken_tsuki_400.png" style="width:150px;"> |
+| **Hitosashi Yubi Ippon Ken** | Jodan, Chudan – pekefinger-knoke | <img src="/images/syllabus/kooman/hitosashiyubi_ippon_ken_tsuki_400.png" style="width:150px;"> |
+| **Yama Tsuki** | U-formet dobbel slag | <img src="/images/syllabus/kooman/seiken_yama_tsuki_400.png" style="width:150px;"> |
 
 ### 2. Uke (Blokkeringer)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| **Kake Uke** | Krokformet blokk |
-| **Morote Kake Uke** | Dobbel krokformet blokk |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| **Kake Uke** | Krokformet blokk | <img src="/images/syllabus/kooman/kake_uke_400.png" style="width:150px;"> |
+| **Morote Kake Uke** | Dobbel krokformet blokk | <img src="/images/syllabus/kooman/kake_morote_jodan_uke_400.png" style="width:150px;"> |
 
 ### 3. Keri (Spark)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| Tobi Mae Geri | Hopp-frontspark |
-| Tobi Nidan Geri | Hopp med to spark |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| Tobi Mae Geri | Hopp-frontspark | <img src="/images/syllabus/kooman/mae_tobi_geri_400.png" style="width:150px;"> |
+| Tobi Nidan Geri | Hopp med to spark | <img src="/images/syllabus/kooman/tobi_mae_nidan_geri_400.png" style="width:150px;"> |
 
 ### Ido (Grunnleggende bevegelser)
 
@@ -48,11 +48,11 @@ weight: 2
 
 ### Geki Sai Dai
 <div style="overflow:hidden;clear:both;"></div>
-<a href="https://www.youtube.com/watch?v=ZmehwG4Avqw" target="_blank" style="display:block;position:relative;margin-bottom:16px;max-width:100%;clear:both;"><img src="https://img.youtube.com/vi/ZmehwG4Avqw/hqdefault.jpg" style="width:100%;border-radius:8px;"><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(200,0,0,0.85);border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;"><span style="color:white;font-size:22px;margin-left:5px;">&#9654;</span></div></a>
+<video controls preload="none" playsinline width="100%" style="border-radius:8px;max-width:560px;display:block;margin-bottom:16px;"><source src="https://jaapkooman.nl/images/kyokushin_karate/kata/gekisai_dai/gekisai_dai.mp4" type="video/mp4"></video>
 
 ### Tensho
 <div style="overflow:hidden;clear:both;"></div>
-<a href="https://www.youtube.com/watch?v=Yk1Gk4yJjkw" target="_blank" style="display:block;position:relative;margin-bottom:16px;max-width:100%;clear:both;"><img src="https://img.youtube.com/vi/Yk1Gk4yJjkw/hqdefault.jpg" style="width:100%;border-radius:8px;"><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(200,0,0,0.85);border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;"><span style="color:white;font-size:22px;margin-left:5px;">&#9654;</span></div></a>
+<video controls preload="none" playsinline width="100%" style="border-radius:8px;max-width:560px;display:block;margin-bottom:16px;"><source src="https://jaapkooman.nl/images/kyokushin_karate/kata/tensho/tensho.mp4" type="video/mp4"></video>
 
 ---
 

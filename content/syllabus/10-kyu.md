@@ -29,14 +29,14 @@ weight: 10
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| **(Seiken/Shuto) Jodan Uke** | Blokkering oppover | |
-| **(Seiken/Shuto) Mae Gedan Barai** | Blokkering nedover | |
+| **(Seiken/Shuto) Jodan Uke** | Blokkering oppover | <img src="/images/syllabus/kooman/seiken_jodan_uke_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shuto_jodan_uke_400.png" style="width:150px;"> |
+| **(Seiken/Shuto) Mae Gedan Barai** | Blokkering nedover | <img src="/images/syllabus/kooman/seiken_gedan_barai_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shuto_gedan_barai_400.png" style="width:150px;"> |
 
 ### 4. Keri (Spark)
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| Hiza Geri | Knespark | |
+| Hiza Geri | Knespark | <img src="/images/syllabus/kooman/hiza_ganmen_geri_400.png" style="width:150px;"> |
 | Kin Geri | Spark mot skritt | <img src="/images/syllabus/10-kyu/kin-geri.jpg" style="width:100px;"> |
 | Mae Geri | Jodan, Chudan, Gedan | <img src="/images/syllabus/10-kyu/mae-geri.png" style="width:150px;"> |
 

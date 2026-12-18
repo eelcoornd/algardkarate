@@ -9,16 +9,16 @@ weight: 0
 
 ### 1. Tsuki (Slag)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| **Toho Uchi** | Tigermunn-slag |
-| **Age Jodan Tsuki** | Stigende slag mot Jodan |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| **Toho Uchi** | Tigermunn-slag | <img src="/images/syllabus/kooman/toho_uchi_400.png" style="width:150px;"> |
+| **Age Jodan Tsuki** | Stigende slag mot Jodan | <img src="/images/syllabus/kooman/seiken_age_tsuki_400.png" style="width:150px;"> |
 
 ### 2. Uke (Blokkeringer)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| **Morote Haito Uchi Uke** | Dobbel innerhåndkant blokk innenfra ut |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| **Morote Haito Uchi Uke** | Dobbel innerhåndkant blokk innenfra ut | <img src="/images/syllabus/kooman/haito_morote_uchi_uke_400.png" style="width:150px;"> |
 
 ---
 
@@ -26,7 +26,7 @@ weight: 0
 
 ### Saifa
 <div style="overflow:hidden;clear:both;"></div>
-<a href="https://www.youtube.com/watch?v=bO1aHLdoQ7c" target="_blank" style="display:block;position:relative;margin-bottom:16px;max-width:100%;clear:both;"><img src="https://img.youtube.com/vi/bO1aHLdoQ7c/hqdefault.jpg" style="width:100%;border-radius:8px;"><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(200,0,0,0.85);border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;"><span style="color:white;font-size:22px;margin-left:5px;">&#9654;</span></div></a>
+<video controls preload="none" playsinline width="100%" style="border-radius:8px;max-width:560px;display:block;margin-bottom:16px;"><source src="https://jaapkooman.nl/images/kyokushin_karate/kata/saiha/saiha.mp4" type="video/mp4"></video>
 
 ### Pinan Sono Ichi til Go i Ura
 

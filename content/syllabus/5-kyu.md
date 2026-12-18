@@ -15,27 +15,27 @@ weight: 5
 
 ### 2. Tsuki (Slag)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| **Shotei Uchi** | Jodan, Chudan, Gedan |
-| **Age Hiji Ate** | Jodan, Chudan |
-| **Oroshi Hiji Ate** | Albue nedover |
-| **Jun Tsuki** | Jodan, Chudan, Gedan |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| **Shotei Uchi** | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/shotei_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shotei_chudan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shotei_gedan_uchi_400.png" style="width:150px;"> |
+| **Age Hiji Ate** | Jodan, Chudan | <img src="/images/syllabus/kooman/hiji_age_jodan_ate_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/hiji_chudan_age_ate_400.png" style="width:150px;"> |
+| **Oroshi Hiji Ate** | Albue nedover | <img src="/images/syllabus/kooman/hiji_oroshi_ate_400.png" style="width:150px;"> |
+| **Jun Tsuki** | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/seiken_jun_tsuki_400.png" style="width:150px;"> |
 
 ### 3. Uke (Blokkeringer)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| **Seiken Juji Uke** | Jodan, Gedan |
-| **Shuto Juji Uke** | Jodan, Gedan |
-| **Shotei Uke** | Jodan, Chudan, Gedan |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| **Seiken Juji Uke** | Jodan, Gedan | <img src="/images/syllabus/kooman/seiken_juji_jodan_uke_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/seiken_juji_gedan_uke_400.png" style="width:150px;"> |
+| **Shuto Juji Uke** | Jodan, Gedan | <img src="/images/syllabus/kooman/shuto_jodan_juji_uke_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shuto_gedan_juji_uke_400.png" style="width:150px;"> |
+| **Shotei Uke** | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/shotei_jodan_uke_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shotei_chudan_uke_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shotei_gedan_uke_400.png" style="width:150px;"> |
 
 ### 4. Keri (Spark)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| Oroshi Uchi Kakato Geri | Hælspark nedover, innover |
-| Oroshi Soto Kakato Geri | Hælspark nedover, utover |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| Oroshi Uchi Kakato Geri | Hælspark nedover, innover | |
+| Oroshi Soto Kakato Geri | Hælspark nedover, utover | |
 
 ### Ido (Grunnleggende bevegelser)
 
@@ -51,7 +51,7 @@ weight: 5
 
 ### Pinan Sono Yon
 <div style="overflow:hidden;clear:both;"></div>
-<a href="https://www.youtube.com/watch?v=Oo6dJsdXcL0" target="_blank" style="display:block;position:relative;margin-bottom:16px;max-width:100%;clear:both;"><img src="https://img.youtube.com/vi/Oo6dJsdXcL0/hqdefault.jpg" style="width:100%;border-radius:8px;"><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(200,0,0,0.85);border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;"><span style="color:white;font-size:22px;margin-left:5px;">&#9654;</span></div></a>
+<video controls preload="none" playsinline width="100%" style="border-radius:8px;max-width:560px;display:block;margin-bottom:16px;"><source src="https://jaapkooman.nl/images/kyokushin_karate/kata/pinan/pinan_sono_yon.mp4" type="video/mp4"></video>
 
 ---
 

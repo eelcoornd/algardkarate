@@ -9,23 +9,23 @@ weight: 4
 
 ### 1. Tsuki (Slag)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| **Koken Uchi** | Jodan, Chudan, Gedan |
-| **Mae Hiji Ate** | Jodan, Chudan |
-| **Haishu Uchi** | Jodan, Chudan |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| **Koken Uchi** | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/koken_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/koken_chudan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/koken_gedan_uchi_400.png" style="width:150px;"> |
+| **Mae Hiji Ate** | Jodan, Chudan | <img src="/images/syllabus/kooman/hiji_mae_jodan_ate_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/hiji_mae_chudan_ate_400.png" style="width:150px;"> |
+| **Haishu Uchi** | Jodan, Chudan | <img src="/images/syllabus/kooman/haishu_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/haishu_chudan_uchi_400.png" style="width:150px;"> |
 
 ### 2. Uke (Blokkeringer)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| **Koken Uke** | Jodan, Chudan, Gedan |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| **Koken Uke** | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/koken_chudan_uke_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/koken_gedan_uke_400.png" style="width:150px;"> |
 
 ### 3. Keri (Spark)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| Kake Geri | Jodan, Chudan, Gedan |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| Kake Geri | Jodan, Chudan, Gedan | |
 
 ### Ido (Grunnleggende bevegelser)
 
@@ -40,19 +40,19 @@ weight: 4
 
 ### Pinan Sono Go
 <div style="overflow:hidden;clear:both;"></div>
-<a href="https://www.youtube.com/watch?v=qIcb0ld-PKc" target="_blank" style="display:block;position:relative;margin-bottom:16px;max-width:100%;clear:both;"><img src="https://img.youtube.com/vi/qIcb0ld-PKc/hqdefault.jpg" style="width:100%;border-radius:8px;"><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(200,0,0,0.85);border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;"><span style="color:white;font-size:22px;margin-left:5px;">&#9654;</span></div></a>
+<video controls preload="none" playsinline width="100%" style="border-radius:8px;max-width:560px;display:block;margin-bottom:16px;"><source src="https://jaapkooman.nl/images/kyokushin_karate/kata/pinan/pinan_sono_go.mp4" type="video/mp4"></video>
 
 ### Taikyoku Sono Ichi Ura
 <div style="overflow:hidden;clear:both;"></div>
-<a href="https://www.youtube.com/watch?v=4-G5GyL35Hk" target="_blank" style="display:block;position:relative;margin-bottom:16px;max-width:100%;clear:both;"><img src="https://img.youtube.com/vi/4-G5GyL35Hk/hqdefault.jpg" style="width:100%;border-radius:8px;"><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(200,0,0,0.85);border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;"><span style="color:white;font-size:22px;margin-left:5px;">&#9654;</span></div></a>
+<video controls preload="none" playsinline width="100%" style="border-radius:8px;max-width:560px;display:block;margin-bottom:16px;"><source src="https://jaapkooman.nl/images/kyokushin_karate/kata/taikyoku_ura/taikyoku_sono_ichi_ura.mp4" type="video/mp4"></video>
 
 ### Taikyoku Sono Ni Ura
 <div style="overflow:hidden;clear:both;"></div>
-<a href="https://www.youtube.com/watch?v=BRVEUEHs8Ew" target="_blank" style="display:block;position:relative;margin-bottom:16px;max-width:100%;clear:both;"><img src="https://img.youtube.com/vi/BRVEUEHs8Ew/hqdefault.jpg" style="width:100%;border-radius:8px;"><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(200,0,0,0.85);border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;"><span style="color:white;font-size:22px;margin-left:5px;">&#9654;</span></div></a>
+<video controls preload="none" playsinline width="100%" style="border-radius:8px;max-width:560px;display:block;margin-bottom:16px;"><source src="https://jaapkooman.nl/images/kyokushin_karate/kata/taikyoku_ura/taikyoku_sono_ni_ura.mp4" type="video/mp4"></video>
 
 ### Taikyoku Sono San Ura
 <div style="overflow:hidden;clear:both;"></div>
-<a href="https://www.youtube.com/watch?v=sN3Q0YCa3Sk" target="_blank" style="display:block;position:relative;margin-bottom:16px;max-width:100%;clear:both;"><img src="https://img.youtube.com/vi/sN3Q0YCa3Sk/hqdefault.jpg" style="width:100%;border-radius:8px;"><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(200,0,0,0.85);border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;"><span style="color:white;font-size:22px;margin-left:5px;">&#9654;</span></div></a>
+<video controls preload="none" playsinline width="100%" style="border-radius:8px;max-width:560px;display:block;margin-bottom:16px;"><source src="https://jaapkooman.nl/images/kyokushin_karate/kata/taikyoku_ura/taikyoku_sono_san_ura.mp4" type="video/mp4"></video>
 
 ---
 

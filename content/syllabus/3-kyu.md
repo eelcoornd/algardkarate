@@ -9,25 +9,25 @@ weight: 3
 
 ### 1. Tsuki (Slag)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| **Hira Ken Tsuki** | Jodan, Chudan |
-| **Hira Ken Oroshi Uchi** | Flatt knokeslag nedover |
-| **Hira Ken Mawashi Uchi** | Flatt knokeslag i sirkel |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| **Hira Ken Tsuki** | Jodan, Chudan | <img src="/images/syllabus/kooman/hira_ken_tsuki_400.png" style="width:150px;"> |
+| **Hira Ken Oroshi Uchi** | Flatt knokeslag nedover | <img src="/images/syllabus/kooman/hiraken_oroshi_uchi_400.png" style="width:150px;"> |
+| **Hira Ken Mawashi Uchi** | Flatt knokeslag i sirkel | <img src="/images/syllabus/kooman/hiraken_mawashi_uchi_400.png" style="width:150px;"> |
 
 ### 2. Uke (Blokkeringer)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| **Gedan Shotei Morote Uke** | Dobbelt håndflate-blokk lavt |
-| **Gedan Shuto Morote Uke** | Dobbelt håndkant-blokk lavt |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| **Gedan Shotei Morote Uke** | Dobbelt håndflate-blokk lavt | <img src="/images/syllabus/kooman/shotei_morote_gedan_uke_400.png" style="width:150px;"> |
+| **Gedan Shuto Morote Uke** | Dobbelt håndkant-blokk lavt | <img src="/images/syllabus/kooman/shuto_morote_gedan_uke_400.png" style="width:150px;"> |
 
 ### 3. Keri (Spark)
 
-| Teknikk | Beskrivelse |
-|---|---|
-| Mae Kakato Geri | Jodan, Chudan, Gedan |
-| Age Kakato Ushiro Geri | Stigende hælspark bakover |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| Mae Kakato Geri | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/jodan_mae_kagato_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_mae_kagato_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/gedan_mae_kagato_geri_400.png" style="width:150px;"> |
+| Age Kakato Ushiro Geri | Stigende hælspark bakover | <img src="/images/syllabus/kooman/age_ushiro_kagato_geri_400.png" style="width:150px;"> |
 
 ### Ido (Grunnleggende bevegelser)
 
@@ -42,7 +42,7 @@ weight: 3
 
 ### Tsuki No Kata
 <div style="overflow:hidden;clear:both;"></div>
-<a href="https://www.youtube.com/watch?v=PqNHZcrXvNE" target="_blank" style="display:block;position:relative;margin-bottom:16px;max-width:100%;clear:both;"><img src="https://img.youtube.com/vi/PqNHZcrXvNE/hqdefault.jpg" style="width:100%;border-radius:8px;"><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(200,0,0,0.85);border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;"><span style="color:white;font-size:22px;margin-left:5px;">&#9654;</span></div></a>
+<video controls preload="none" playsinline width="100%" style="border-radius:8px;max-width:560px;display:block;margin-bottom:16px;"><source src="https://jaapkooman.nl/images/kyokushin_karate/kata/tsuki_no_kata/tsuki_no_kata.mp4" type="video/mp4"></video>
 
 ---
 
