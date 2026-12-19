@@ -20,7 +20,7 @@ weight: 1
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
 | **Chudan Haito Uchi Uke** | Innerhåndkant blokk innenfra ut | <img src="/images/syllabus/kooman/haito_uchi_uke_400.png" style="width:150px;"> |
-| **Osae Uke** | Trykkende blokk | |
+| **Osae Uke** | Trykkende blokk | <img src="/images/syllabus/kooman/shotei_oase_uke_400.png" style="width:150px;"> |
 
 ### 3. Keri (Spark)
 

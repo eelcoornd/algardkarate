@@ -17,7 +17,7 @@ weight: 6
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| **Shuto Yoko Ganmen Uchi** | Håndkant til siden av ansiktet | |
+| **Shuto Yoko Ganmen Uchi** | Håndkant til siden av ansiktet | <img src="/images/syllabus/kooman/shuto_ganmen_uchi_400.png" style="width:150px;"> |
 | **Shuto Sakotsu Uchi** | Håndkant til kragebein | <img src="/images/syllabus/kooman/shuto_sakotsu_uchi_400.png" style="width:150px;"> |
 | **Shuto Hizo Uchi** | Håndkant til milt | <img src="/images/syllabus/kooman/shuto_hizo_uchi_400.png" style="width:150px;"> |
 | **Shuto Jodan Uchi Uchi** | Innover håndkantslag mot Jodan | <img src="/images/syllabus/kooman/shuto_uchi_uchi_400.png" style="width:150px;"> |

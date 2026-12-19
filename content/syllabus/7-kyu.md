@@ -37,7 +37,7 @@ weight: 7
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
 | Jodan Uchi Heisoku Geri | | <img src="/images/syllabus/kooman/haisoku_jodan_uchi_mawashi_geri_400.png" style="width:150px;"> |
-| Ago Jodan Geri | Spark mot hake | |
+| Ago Jodan Geri | Spark mot hake | <img src="/images/syllabus/kooman/chusoku_jodan_age_geri_400.png" style="width:150px;"> |
 
 ### 5. Kokyu Ho (Pusteteknikker)
 

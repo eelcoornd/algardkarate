@@ -25,7 +25,7 @@ weight: 4
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| Kake Geri | Jodan, Chudan, Gedan | |
+| Kake Geri | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/jodan_kagato_kake_geri_200.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_kake_kagato_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/gedan_kake_kagato_geri_400.png" style="width:150px;"> |
 
 ### Ido (Grunnleggende bevegelser)
 

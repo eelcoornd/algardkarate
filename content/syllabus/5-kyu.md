@@ -34,8 +34,8 @@ weight: 5
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| Oroshi Uchi Kakato Geri | Hælspark nedover, innover | |
-| Oroshi Soto Kakato Geri | Hælspark nedover, utover | |
+| Oroshi Uchi Kakato Geri | Hælspark nedover, innover | <img src="/images/syllabus/kooman/kagato_uchi_oroshi_geri_400.png" style="width:150px;"> |
+| Oroshi Soto Kakato Geri | Hælspark nedover, utover | <img src="/images/syllabus/kooman/kagato_soto_oroshi_geri_400.png" style="width:150px;"> |
 
 ### Ido (Grunnleggende bevegelser)
 
