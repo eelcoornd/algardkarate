@@ -13,7 +13,7 @@ weight: 8
 |---|---|
 | Kiba Dachi | <img src="/images/syllabus/kiba-dachi.png" style="height:80px;"> |
 | **Tsuru Ashi Dachi** | <img src="/images/syllabus/tsuru-ashi-dachi.png" style="height:80px;"> |
-| Kumite No Kamae | Dachi Waza - 立伎 |
+| Kumite No Kamae | <img src="/images/syllabus/kooman/kumite_dachi_400.png" style="width:150px;"> |
 
 ### 2. Tsuki (Slag)
 

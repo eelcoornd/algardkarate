@@ -9,11 +9,11 @@ weight: 7
 
 ### 1. Tachikata (Stillinger)
 
-| Teknikk |
-|---|
-| Uchi Hachiji Dachi |
-| Neko Ashi Dachi |
-| Shiko Dachi |
+| Teknikk | Bilde |
+|---|---|
+| Uchi Hachiji Dachi | <img src="/images/syllabus/kooman/uchi_hachi_ji_dachi_400.png" style="width:150px;"> |
+| Neko Ashi Dachi | <img src="/images/syllabus/kooman/neko_ashi_dachi_400.png" style="width:150px;"> |
+| Shiko Dachi | <img src="/images/syllabus/kooman/shiko_dachi_400.png" style="width:150px;"> |
 
 ### 2. Tsuki (Slag)
 

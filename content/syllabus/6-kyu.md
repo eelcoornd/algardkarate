@@ -9,9 +9,9 @@ weight: 6
 
 ### 1. Tachikata (Stillinger)
 
-| Teknikk |
-|---|
-| Kake Ashi Dachi |
+| Teknikk | Bilde |
+|---|---|
+| Kake Ashi Dachi | <img src="/images/syllabus/kooman/kake_dachi_400.png" style="width:150px;"> |
 
 ### 2. Tsuki (Slag)
 

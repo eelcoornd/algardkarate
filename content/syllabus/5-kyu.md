@@ -9,9 +9,9 @@ weight: 5
 
 ### 1. Tachikata (Stillinger)
 
-| Teknikk |
-|---|
-| Moro Ashi Dachi |
+| Teknikk | Bilde |
+|---|---|
+| Moro Ashi Dachi | <img src="/images/syllabus/kooman/moro_ashi_dachi_400.png" style="width:150px;"> |
 
 ### 2. Tsuki (Slag)
 
