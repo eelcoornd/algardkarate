@@ -28,7 +28,7 @@ weight: 1
 |---|---|---|
 | Yoko Tobi Geri | Hopp-sidespark | <img src="/images/syllabus/kooman/yoko_tobi_geri_400.png" style="width:150px;"> |
 | Mawashi Tobi Geri | Hopp-sirkelspark | <img src="/images/syllabus/kooman/mawashi_tobi_geri_400.png" style="width:150px;"> |
-| Ushiro Tobi Geri | Hopp-bakoverspark | |
+| Ushiro Tobi Geri | Hopp-bakoverspark | <img src="/images/syllabus/kooman/ushiro_tobi_geri_400.png" style="width:150px;"> |
 | Ushiro Mawashi Tobi Geri | Hopp-bakover sirkelspark | <img src="/images/syllabus/kooman/ushiro_mawashi_tobi_geri_400.png" style="width:150px;"> |
 
 ---

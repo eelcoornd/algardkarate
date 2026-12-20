@@ -57,7 +57,7 @@ For spørsmål kan du kontakte oss på e-post:
 
 <div class="kontakt-map">
   <iframe
-    src="https://www.google.com/maps?q=B%C3%A6rland+skole,+%C3%85lg%C3%A5rd&output=embed"
+    src="https://maps.google.com/maps?q=58.775943,5.827567&z=16&output=embed"
     width="100%" height="300" style="border:0;border-radius:12px;"
     loading="lazy" referrerpolicy="no-referrer-when-downgrade"
     allowfullscreen></iframe>
