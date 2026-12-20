@@ -22,7 +22,7 @@ weight: 7
 | **Tettsui Komi Kami** | | <img src="/images/syllabus/kooman/tettsui_kome_kami_uchi_400.png" style="width:150px;"> |
 | **Tettsui Oroshi Ganmen Uchi** | Hammerslag nedover mot ansikt | <img src="/images/syllabus/kooman/tettsui_oroshi_ganmen_uchi_400.png" style="width:150px;"> |
 | **Tettsui Hizo Uchi** | Hammerslag mot milt | <img src="/images/syllabus/kooman/tettsui_hizo_uchi_400.png" style="width:150px;"> |
-| **Tettsui Yoko Uchi Mae** | Jodan, Chudan, Gedan | |
+| **Tettsui Yoko Uchi Mae** | Jodan, Chudan, Gedan | <img src="/images/syllabus/namkko/tetsui_mae_yoko_uchi_gedan.png" style="width:150px;"> |
 | **Tettsui Yoko Uchi** | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/tettsui_yoko_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/tettsui_yoko_chudan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/tettsui_yoko_gedan_uchi_400.png" style="width:150px;"> |
 
 ### 3. Uke (Blokkeringer)
