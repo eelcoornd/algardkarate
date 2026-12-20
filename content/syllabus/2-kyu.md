@@ -11,7 +11,7 @@ weight: 2
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| **Ryuto Ken Tsuki** | Jodan, Chudan | <img src="/images/syllabus/kooman/ryuto_ken_tsuki_400.png" style="width:150px;"> |
+| **Ryuto Ken Tsuki** | Slag med fremskutt knoke på langfingeren (Jodan, Chudan) | <img src="/images/syllabus/kooman/ryuto_ken_tsuki_400.png" style="width:150px;"> |
 | **Naka Yubi Ippon Ken** | Jodan, Chudan – langfinger-knoke | <img src="/images/syllabus/kooman/nakayubi_ippon_ken_tsuki_400.png" style="width:150px;"> |
 | **Oya Yubi Ippon Ken** | Jodan, Chudan – tommelknoke | <img src="/images/syllabus/kooman/oyayubi_ippon_ken_tsuki_400.png" style="width:150px;"> |
 | **Hitosashi Yubi Ippon Ken** | Jodan, Chudan – pekefinger-knoke | <img src="/images/syllabus/kooman/hitosashiyubi_ippon_ken_tsuki_400.png" style="width:150px;"> |

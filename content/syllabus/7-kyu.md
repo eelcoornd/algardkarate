@@ -9,21 +9,21 @@ weight: 7
 
 ### 1. Tachikata (Stillinger)
 
-| Teknikk | Bilde |
-|---|---|
-| Uchi Hachiji Dachi | <img src="/images/syllabus/kooman/uchi_hachi_ji_dachi_400.png" style="width:150px;"> |
-| Neko Ashi Dachi | <img src="/images/syllabus/kooman/neko_ashi_dachi_400.png" style="width:150px;"> |
-| Shiko Dachi | <img src="/images/syllabus/kooman/shiko_dachi_400.png" style="width:150px;"> |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| Uchi Hachiji Dachi | Bena en skulderbredde fra hverandre, tærne pekende innover | <img src="/images/syllabus/kooman/uchi_hachi_ji_dachi_400.png" style="width:150px;"> |
+| Neko Ashi Dachi | Kattestilling. Nesten all vekt på bakre ben, fremre fot hviler lett på fotballen | <img src="/images/syllabus/kooman/neko_ashi_dachi_400.png" style="width:150px;"> |
+| Shiko Dachi | Som Kiba Dachi, men med tærne pekende utover ca. 45 grader | <img src="/images/syllabus/kooman/shiko_dachi_400.png" style="width:150px;"> |
 
 ### 2. Tsuki (Slag)
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| **Tettsui Komi Kami** | | <img src="/images/syllabus/kooman/tettsui_kome_kami_uchi_400.png" style="width:150px;"> |
+| **Tettsui Komi Kami** | Hammerneveslag mot tinningen | <img src="/images/syllabus/kooman/tettsui_kome_kami_uchi_400.png" style="width:150px;"> |
 | **Tettsui Oroshi Ganmen Uchi** | Hammerslag nedover mot ansikt | <img src="/images/syllabus/kooman/tettsui_oroshi_ganmen_uchi_400.png" style="width:150px;"> |
 | **Tettsui Hizo Uchi** | Hammerslag mot milt | <img src="/images/syllabus/kooman/tettsui_hizo_uchi_400.png" style="width:150px;"> |
-| **Tettsui Yoko Uchi Mae** | Jodan, Chudan, Gedan | <img src="/images/syllabus/namkko/tetsui_mae_yoko_uchi_gedan.png" style="width:150px;"> |
-| **Tettsui Yoko Uchi** | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/tettsui_yoko_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/tettsui_yoko_chudan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/tettsui_yoko_gedan_uchi_400.png" style="width:150px;"> |
+| **Tettsui Yoko Uchi Mae** | Hammerneveslag ut til siden, framover (Jodan, Chudan, Gedan) | <img src="/images/syllabus/namkko/tetsui_mae_yoko_uchi_gedan.png" style="width:150px;"> |
+| **Tettsui Yoko Uchi** | Hammerneveslag rett ut til siden (Jodan, Chudan, Gedan) | <img src="/images/syllabus/kooman/tettsui_yoko_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/tettsui_yoko_chudan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/tettsui_yoko_gedan_uchi_400.png" style="width:150px;"> |
 
 ### 3. Uke (Blokkeringer)
 
@@ -36,7 +36,7 @@ weight: 7
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| Jodan Uchi Heisoku Geri | | <img src="/images/syllabus/kooman/haisoku_jodan_uchi_mawashi_geri_400.png" style="width:150px;"> |
+| Jodan Uchi Heisoku Geri | Høyt spark innenfra og ut med vristen | <img src="/images/syllabus/kooman/haisoku_jodan_uchi_mawashi_geri_400.png" style="width:150px;"> |
 | Ago Jodan Geri | Spark mot hake | <img src="/images/syllabus/kooman/chusoku_jodan_age_geri_400.png" style="width:150px;"> |
 
 ### 5. Kokyu Ho (Pusteteknikker)

@@ -11,9 +11,9 @@ weight: 1
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| **Keiko Uchi** | | <img src="/images/syllabus/kooman/keiko_uchi_400.png" style="width:150px;"> |
-| **Haito Uchi** | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/haito_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/haito_chudan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/haito_gedan_uchi_400.png" style="width:150px;"> |
-| **Morote Haito Uchi** | Jodan, Chudan | <img src="/images/syllabus/kooman/haito_morote_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/haito_morote_chudan_uchi_400.png" style="width:150px;"> |
+| **Keiko Uchi** | Slag med samlede fingertupper («hanehode») | <img src="/images/syllabus/kooman/keiko_uchi_400.png" style="width:150px;"> |
+| **Haito Uchi** | Slag med innerkanten av hånden (tommelsiden) (Jodan, Chudan, Gedan) | <img src="/images/syllabus/kooman/haito_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/haito_chudan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/haito_gedan_uchi_400.png" style="width:150px;"> |
+| **Morote Haito Uchi** | Slag med innerkanten av begge hender samtidig (Jodan, Chudan) | <img src="/images/syllabus/kooman/haito_morote_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/haito_morote_chudan_uchi_400.png" style="width:150px;"> |
 
 ### 2. Uke (Blokkeringer)
 

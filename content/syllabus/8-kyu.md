@@ -9,15 +9,15 @@ weight: 8
 
 ### 1. Tachikata (Stillinger)
 
-| Teknikk | |
-|---|---|
-| Kiba Dachi | <img src="/images/syllabus/kiba-dachi.png" style="height:80px;"> |
-| **Tsuru Ashi Dachi** | <img src="/images/syllabus/tsuru-ashi-dachi.png" style="height:80px;"> |
-| Kumite No Kamae | <img src="/images/syllabus/kooman/kumite_dachi_400.png" style="width:150px;"> |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| Kiba Dachi | Hestestilling. Bena ca. to skulderbredder fra hverandre, tærne pekende framover, knærne bøyd og presset utover | <img src="/images/syllabus/kiba-dachi.png" style="height:80px;"> |
+| **Tsuru Ashi Dachi** | Tranestilling. Står på ett ben, den løftede foten hviler bak kneet på standbenet | <img src="/images/syllabus/tsuru-ashi-dachi.png" style="height:80px;"> |
+| Kumite No Kamae | Kampstilling med hendene oppe i garde | <img src="/images/syllabus/kooman/kumite_dachi_400.png" style="width:150px;"> |
 
 ### 2. Tsuki (Slag)
 
-| Teknikk | Beskrivelse | |
+| Teknikk | Beskrivelse | Bilde |
 |---|---|---|
 | **Uraken Ganmen Uchi** | Baknokeslag mot ansiktet forfra | <img src="/images/syllabus/kooman/uraken_ganmen_uchi_400.png" style="width:150px;"> |
 | **Uraken Sayu Ganmen Uchi** | Baknokeslag mot siden av ansiktet | <img src="/images/syllabus/kooman/uraken_saya_ganmen_uchi_400.png" style="width:150px;"> |
@@ -27,7 +27,7 @@ weight: 8
 
 ### 3. Uke (Blokkeringer)
 
-| Teknikk | Beskrivelse | |
+| Teknikk | Beskrivelse | Bilde |
 |---|---|---|
 | **Uchi Uke** Gedan Barai **Seiken/Shuto** | med begge hender samtidig | <img src="/images/syllabus/kooman/seiken_uchi_uke_gedan_barai_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shuto_uchi_uke_gedan_barai_400.png" style="width:150px;"> |
 | **Morote Chudan Uchi Uke** | Støttet blokk utenfra og inn | <img src="/images/syllabus/kooman/seiken_morote_uchi_uke_400.png" style="width:150px;"> |
@@ -36,10 +36,10 @@ weight: 8
 
 | Teknikk | | Bilde |
 |---|---|---|
-| Kansetsu Geri | | <img src="/images/syllabus/kooman/kansetsu_geri_400.png" style="width:150px;"> |
-| Yoko Geri (Jodan, Chudan) | | <img src="/images/syllabus/kooman/jodan_yoko_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_yoko_geri_400.png" style="width:150px;"> |
-| Mawashi Geri Chusoku (Jodan, Chudan, Gedan) | | <img src="/images/syllabus/kooman/chusoku_jodan_mawashi_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chusoku_chudan_mawashi_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chusoku_gedan_mawashi_geri_400.png" style="width:150px;"> |
-| Mawashi Geri Haisoku (Jodan, Chudan, Gedan) | | <img src="/images/syllabus/kooman/mawashi_geri_haisoku_jodan_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/mawashi_geri_haisoku_chudan_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/heisoku_gedan_mawashi_geri_400.png" style="width:150px;"> |
+| Kansetsu Geri | Tråkkspark med fotkanten mot motstanderens kneledd | <img src="/images/syllabus/kooman/kansetsu_geri_400.png" style="width:150px;"> |
+| Yoko Geri (Jodan, Chudan) | Sidespark med fotkanten (sokuto) | <img src="/images/syllabus/kooman/jodan_yoko_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_yoko_geri_400.png" style="width:150px;"> |
+| Mawashi Geri Chusoku (Jodan, Chudan, Gedan) | Sirkelspark med fotballen | <img src="/images/syllabus/kooman/chusoku_jodan_mawashi_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chusoku_chudan_mawashi_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chusoku_gedan_mawashi_geri_400.png" style="width:150px;"> |
+| Mawashi Geri Haisoku (Jodan, Chudan, Gedan) | Sirkelspark med vristen | <img src="/images/syllabus/kooman/mawashi_geri_haisoku_jodan_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/mawashi_geri_haisoku_chudan_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/heisoku_gedan_mawashi_geri_400.png" style="width:150px;"> |
 
 ### Ido (Grunnleggende bevegelser)
 

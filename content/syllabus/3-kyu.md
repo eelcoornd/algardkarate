@@ -11,7 +11,7 @@ weight: 3
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| **Hira Ken Tsuki** | Jodan, Chudan | <img src="/images/syllabus/kooman/hira_ken_tsuki_400.png" style="width:150px;"> |
+| **Hira Ken Tsuki** | Slag med flat knyttneve (andre fingerledd) (Jodan, Chudan) | <img src="/images/syllabus/kooman/hira_ken_tsuki_400.png" style="width:150px;"> |
 | **Hira Ken Oroshi Uchi** | Flatt knokeslag nedover | <img src="/images/syllabus/kooman/hiraken_oroshi_uchi_400.png" style="width:150px;"> |
 | **Hira Ken Mawashi Uchi** | Flatt knokeslag i sirkel | <img src="/images/syllabus/kooman/hiraken_mawashi_uchi_400.png" style="width:150px;"> |
 
@@ -26,7 +26,7 @@ weight: 3
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| Mae Kakato Geri | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/jodan_mae_kagato_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_mae_kagato_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/gedan_mae_kagato_geri_400.png" style="width:150px;"> |
+| Mae Kakato Geri | Frontspark med hælen (Jodan, Chudan, Gedan) | <img src="/images/syllabus/kooman/jodan_mae_kagato_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_mae_kagato_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/gedan_mae_kagato_geri_400.png" style="width:150px;"> |
 | Age Kakato Ushiro Geri | Stigende hælspark bakover | <img src="/images/syllabus/kooman/age_ushiro_kagato_geri_400.png" style="width:150px;"> |
 
 ### Ido (Grunnleggende bevegelser)

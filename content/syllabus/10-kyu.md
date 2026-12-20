@@ -20,10 +20,10 @@ weight: 10
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| **Seiken Oi Tsuki** | Jodan, Chudan, Gedan | <img src="/images/syllabus/10-kyu/seiken-oi-tsuki.png" style="width:150px;"> |
-| **Seiken Gyaku Tsuki** | Jodan, Chudan, Gedan | <img src="/images/syllabus/10-kyu/seiken-gyaku-tsuki.png" style="width:150px;"> |
-| **Seiken Morote Tsuki** | Jodan, Chudan, Gedan | <img src="/images/syllabus/10-kyu/seiken-morote-tsuki.png" style="width:100px;"> |
-| **Seiken Ago Uchi** | | <img src="/images/syllabus/10-kyu/seiken-ago-uchi.png" style="width:150px;"> |
+| **Seiken Oi Tsuki** | Slag med knyttneven på samme side som fremre fot, i bevegelse framover (Jodan, Chudan, Gedan) | <img src="/images/syllabus/10-kyu/seiken-oi-tsuki.png" style="width:150px;"> |
+| **Seiken Gyaku Tsuki** | Slag med knyttneven på motsatt side av fremre fot (Jodan, Chudan, Gedan) | <img src="/images/syllabus/10-kyu/seiken-gyaku-tsuki.png" style="width:150px;"> |
+| **Seiken Morote Tsuki** | Slag med begge knyttnevene samtidig (Jodan, Chudan, Gedan) | <img src="/images/syllabus/10-kyu/seiken-morote-tsuki.png" style="width:100px;"> |
+| **Seiken Ago Uchi** | Slag oppover mot haken med knyttneven | <img src="/images/syllabus/10-kyu/seiken-ago-uchi.png" style="width:150px;"> |
 
 ### 3. Uke (Blokkeringer)
 
@@ -38,7 +38,7 @@ weight: 10
 |---|---|---|
 | Hiza Geri | Knespark | <img src="/images/syllabus/kooman/hiza_ganmen_geri_400.png" style="width:150px;"> |
 | Kin Geri | Spark mot skritt | <img src="/images/syllabus/10-kyu/kin-geri.jpg" style="width:100px;"> |
-| Mae Geri | Jodan, Chudan, Gedan | <img src="/images/syllabus/10-kyu/mae-geri.png" style="width:150px;"> |
+| Mae Geri | Frontspark med fotballen (chusoku) (Jodan, Chudan, Gedan) | <img src="/images/syllabus/10-kyu/mae-geri.png" style="width:150px;"> |
 
 ### 5. Kokyu Ho (Pusteteknikker)
 

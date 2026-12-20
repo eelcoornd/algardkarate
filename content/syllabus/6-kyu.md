@@ -9,9 +9,9 @@ weight: 6
 
 ### 1. Tachikata (Stillinger)
 
-| Teknikk | Bilde |
-|---|---|
-| Kake Ashi Dachi | <img src="/images/syllabus/kooman/kake_dachi_400.png" style="width:150px;"> |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| Kake Ashi Dachi | Krysstilling. Bakre fot krysset bak fremre fot, står på fotballen | <img src="/images/syllabus/kooman/kake_dachi_400.png" style="width:150px;"> |
 
 ### 2. Tsuki (Slag)
 
@@ -24,7 +24,7 @@ weight: 6
 | **Shuto Sakotsu Uchi Komi** | Drivende håndkant til kragebein | <img src="/images/syllabus/kooman/shuto_sakotsu_uchi_komi_400.png" style="width:150px;"> |
 | **Ushiro Hiji Ate** | Albue bakover | <img src="/images/syllabus/kooman/hiji_ushiro_ate_400.png" style="width:150px;"> |
 | **Nihon Nukite** | To-finger spydhånd | <img src="/images/syllabus/kooman/nihon_nukite_400.png" style="width:150px;"> |
-| **Yonhon Nukite** | Jodan, Chudan | <img src="/images/syllabus/kooman/jodan_yonhon_nukite_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_yonhon_nukite_400.png" style="width:150px;"> |
+| **Yonhon Nukite** | Spydhånd med fire fingre, støt med fingertuppene (Jodan, Chudan) | <img src="/images/syllabus/kooman/jodan_yonhon_nukite_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_yonhon_nukite_400.png" style="width:150px;"> |
 
 ### 3. Uke (Blokkeringer)
 
@@ -41,7 +41,7 @@ weight: 6
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
 | Ushiro Geri | Jodan, Chudan, Gedan – 3 metoder | <img src="/images/syllabus/kooman/jodan_ushiro_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_ushiro_geri_1_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_ushiro_geri_2_400.png" style="width:150px;"> |
-| Ushiro Mawashi Geri | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/jodan_ushiro_mawashi_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_ushiro_mawashi_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/gedan_ushiro_mawashi_geri_400.png" style="width:150px;"> |
+| Ushiro Mawashi Geri | Spinnende sirkelspark bakover med hælen (Jodan, Chudan, Gedan) | <img src="/images/syllabus/kooman/jodan_ushiro_mawashi_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_ushiro_mawashi_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/gedan_ushiro_mawashi_geri_400.png" style="width:150px;"> |
 
 ### Ido (Grunnleggende bevegelser)
 

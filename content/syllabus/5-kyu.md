@@ -9,26 +9,26 @@ weight: 5
 
 ### 1. Tachikata (Stillinger)
 
-| Teknikk | Bilde |
-|---|---|
-| Moro Ashi Dachi | <img src="/images/syllabus/kooman/moro_ashi_dachi_400.png" style="width:150px;"> |
+| Teknikk | Beskrivelse | Bilde |
+|---|---|---|
+| Moro Ashi Dachi | Fremre fot et halvt steg foran, vekten likt fordelt, knærne lett bøyd | <img src="/images/syllabus/kooman/moro_ashi_dachi_400.png" style="width:150px;"> |
 
 ### 2. Tsuki (Slag)
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| **Shotei Uchi** | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/shotei_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shotei_chudan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shotei_gedan_uchi_400.png" style="width:150px;"> |
-| **Age Hiji Ate** | Jodan, Chudan | <img src="/images/syllabus/kooman/hiji_age_jodan_ate_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/hiji_chudan_age_ate_400.png" style="width:150px;"> |
+| **Shotei Uchi** | Slag med håndroten (Jodan, Chudan, Gedan) | <img src="/images/syllabus/kooman/shotei_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shotei_chudan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shotei_gedan_uchi_400.png" style="width:150px;"> |
+| **Age Hiji Ate** | Albuestøt oppover (Jodan, Chudan) | <img src="/images/syllabus/kooman/hiji_age_jodan_ate_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/hiji_chudan_age_ate_400.png" style="width:150px;"> |
 | **Oroshi Hiji Ate** | Albue nedover | <img src="/images/syllabus/kooman/hiji_oroshi_ate_400.png" style="width:150px;"> |
-| **Jun Tsuki** | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/seiken_jun_tsuki_400.png" style="width:150px;"> |
+| **Jun Tsuki** | Slag med knyttneven på samme side som fremre fot (Jodan, Chudan, Gedan) | <img src="/images/syllabus/kooman/seiken_jun_tsuki_400.png" style="width:150px;"> |
 
 ### 3. Uke (Blokkeringer)
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| **Seiken Juji Uke** | Jodan, Gedan | <img src="/images/syllabus/kooman/seiken_juji_jodan_uke_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/seiken_juji_gedan_uke_400.png" style="width:150px;"> |
-| **Shuto Juji Uke** | Jodan, Gedan | <img src="/images/syllabus/kooman/shuto_jodan_juji_uke_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shuto_gedan_juji_uke_400.png" style="width:150px;"> |
-| **Shotei Uke** | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/shotei_jodan_uke_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shotei_chudan_uke_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shotei_gedan_uke_400.png" style="width:150px;"> |
+| **Seiken Juji Uke** | Kryssblokk med knyttnevene (Jodan, Gedan) | <img src="/images/syllabus/kooman/seiken_juji_jodan_uke_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/seiken_juji_gedan_uke_400.png" style="width:150px;"> |
+| **Shuto Juji Uke** | Kryssblokk med håndkantene (Jodan, Gedan) | <img src="/images/syllabus/kooman/shuto_jodan_juji_uke_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shuto_gedan_juji_uke_400.png" style="width:150px;"> |
+| **Shotei Uke** | Blokk med håndroten (Jodan, Chudan, Gedan) | <img src="/images/syllabus/kooman/shotei_jodan_uke_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shotei_chudan_uke_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/shotei_gedan_uke_400.png" style="width:150px;"> |
 
 ### 4. Keri (Spark)
 

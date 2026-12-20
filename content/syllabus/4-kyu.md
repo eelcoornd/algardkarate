@@ -11,21 +11,21 @@ weight: 4
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| **Koken Uchi** | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/koken_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/koken_chudan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/koken_gedan_uchi_400.png" style="width:150px;"> |
-| **Mae Hiji Ate** | Jodan, Chudan | <img src="/images/syllabus/kooman/hiji_mae_jodan_ate_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/hiji_mae_chudan_ate_400.png" style="width:150px;"> |
-| **Haishu Uchi** | Jodan, Chudan | <img src="/images/syllabus/kooman/haishu_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/haishu_chudan_uchi_400.png" style="width:150px;"> |
+| **Koken Uchi** | Slag med baksiden av bøyd håndledd (Jodan, Chudan, Gedan) | <img src="/images/syllabus/kooman/koken_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/koken_chudan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/koken_gedan_uchi_400.png" style="width:150px;"> |
+| **Mae Hiji Ate** | Albuestøt framover (Jodan, Chudan) | <img src="/images/syllabus/kooman/hiji_mae_jodan_ate_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/hiji_mae_chudan_ate_400.png" style="width:150px;"> |
+| **Haishu Uchi** | Slag med håndbaken (Jodan, Chudan) | <img src="/images/syllabus/kooman/haishu_jodan_uchi_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/haishu_chudan_uchi_400.png" style="width:150px;"> |
 
 ### 2. Uke (Blokkeringer)
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| **Koken Uke** | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/koken_chudan_uke_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/koken_gedan_uke_400.png" style="width:150px;"> |
+| **Koken Uke** | Blokk med baksiden av bøyd håndledd (Jodan, Chudan, Gedan) | <img src="/images/syllabus/kooman/koken_chudan_uke_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/koken_gedan_uke_400.png" style="width:150px;"> |
 
 ### 3. Keri (Spark)
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| Kake Geri | Jodan, Chudan, Gedan | <img src="/images/syllabus/kooman/jodan_kagato_kake_geri_200.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_kake_kagato_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/gedan_kake_kagato_geri_400.png" style="width:150px;"> |
+| Kake Geri | Krokspark med hælen (Jodan, Chudan, Gedan) | <img src="/images/syllabus/kooman/jodan_kagato_kake_geri_200.png" style="width:150px;"> <img src="/images/syllabus/kooman/chudan_kake_kagato_geri_400.png" style="width:150px;"> <img src="/images/syllabus/kooman/gedan_kake_kagato_geri_400.png" style="width:150px;"> |
 
 ### Ido (Grunnleggende bevegelser)
 

@@ -12,18 +12,18 @@ weight: 9
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
 | **Musubi Dachi** | Hælene samlet, tærne pekende utover | <img src="/images/syllabus/9-kyu/musubi-dachi.png" style="width:120px;"> |
-| **Heiko Dachi** | | <img src="/images/syllabus/9-kyu/heiko-dachi.png" style="width:120px;"> |
-| **Heisoku Dachi** | | <img src="/images/syllabus/9-kyu/heisuko-dachi.png" style="width:120px;"> |
+| **Heiko Dachi** | Føttene parallelle, en skulderbredde fra hverandre, tærne pekende framover | <img src="/images/syllabus/9-kyu/heiko-dachi.png" style="width:120px;"> |
+| **Heisoku Dachi** | Føttene samlet, hæler og tær inntil hverandre | <img src="/images/syllabus/9-kyu/heisuko-dachi.png" style="width:120px;"> |
 | **Kokutsu Dachi** | Bakovervektet stilling | <img src="/images/syllabus/9-kyu/kokutsu-dachi.png" style="width:120px;"> |
 
 ### 2. Tsuki (Slag)
 
 | Teknikk | Beskrivelse | Bilde |
 |---|---|---|
-| **Seiken Shita Tsuki** | | <img src="/images/syllabus/9-kyu/seiken-shita-tsuki.png" style="width:100px;"> |
-| **Seiken Tate Tsuki** | Jodan, Chudan, Gedan | <img src="/images/syllabus/9-kyu/seiken-tate-tsuki.png" style="width:150px;"> |
-| **Seiken Kagi Tsuki** | | <img src="/images/syllabus/9-kyu/seiken-kagi-tsuki.png" style="width:150px;"> |
-| **Hiji Ate** | Jodan, Chudan | <img src="/images/syllabus/9-kyu/hiji-ate.png" style="width:100px;"> |
+| **Seiken Shita Tsuki** | Slag oppover mot kroppen med knyttneven, håndbaken ned | <img src="/images/syllabus/9-kyu/seiken-shita-tsuki.png" style="width:100px;"> |
+| **Seiken Tate Tsuki** | Slag med loddrett knyttneve (tommelen opp) (Jodan, Chudan, Gedan) | <img src="/images/syllabus/9-kyu/seiken-tate-tsuki.png" style="width:150px;"> |
+| **Seiken Kagi Tsuki** | Krokslag på tvers foran kroppen, albuen bøyd ca. 90 grader | <img src="/images/syllabus/9-kyu/seiken-kagi-tsuki.png" style="width:150px;"> |
+| **Hiji Ate** | Albuestøt (Jodan, Chudan) | <img src="/images/syllabus/9-kyu/hiji-ate.png" style="width:100px;"> |
 
 ### 3. Uke (Blokkeringer)
 
