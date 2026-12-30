@@ -1,5 +1,5 @@
 baseURL = "https://www.algardkarate.net/"
-languageCode = "nb-NO"
+locale = "nb-NO"
 title = "Ålgård Karate"
 
 [params]
